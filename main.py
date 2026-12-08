@@ -14,8 +14,8 @@ import os
 import sys
 
 LINE = (
-    "I finished the report a day early, and my reward was an invitation "
-    "to the meeting about why reports are always late."
+    "I finished the report a day early, and my reward was a calendar "
+    "invite to the meeting about why reports are always late."
 )
 
 
